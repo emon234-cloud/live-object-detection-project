@@ -1,0 +1,15 @@
+YOLOv8 Real-Time Detection Test Results
+
+Test 1:
+- Webcam Detection: SUCCESS
+- Person Detection: SUCCESS
+- Bottle Detection: SUCCESS
+
+Test 2:
+- Low Light Detection: PARTIAL SUCCESS
+
+Average Detection Speed:
+- 30 FPS
+
+Model Used:
+- yolov8n.pt
